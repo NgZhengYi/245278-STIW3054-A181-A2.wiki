@@ -11,6 +11,7 @@
 * [Mkyong](https://www.mkyong.com/java/itext-read-and-write-pdf-in-java/)
 * [IText Developers](https://developers.itextpdf.com/question/how-define-width-cell) (Define Table Cell Width)
 * [IText Developers](https://developers.itextpdf.com/examples/tables-itext5/adding-background-table) (Table Design)
+* [IText Developers](https://developers.itextpdf.com/examples/itext-action-second-edition/chapter-4) (Organizing content in tables)
 
 ### Two in One Example
 * [ThinkTibits Blogspot](http://thinktibits.blogspot.com/2012/12/POI-iText-Convert-XLS-to-PDF-Java-Program.html)
