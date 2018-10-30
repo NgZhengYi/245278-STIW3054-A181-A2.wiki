@@ -18,7 +18,12 @@ if(row.getRowNum() < 4 ) {
   // Do something
 }
 ```
-
+When there are numeric on the column, it will be define as double   
+DataFormatter will helps it to format based on your variable type
+```java
+DataFormatter dataFormatter = new DataFormatter();
+number = dataFormatter.formatCellValue(row.getCell(0));
+``` 
 ***
 
 ### Write Pdf
